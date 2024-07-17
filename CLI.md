@@ -1,4 +1,4 @@
-You can provide arguments to the Gale executable to do certain actions before opening the app.
+You can provide arguments to the Gale executable in order to do certain actions before opening the app.
 
 | Argument | Description |
 | :--- | :--- |
