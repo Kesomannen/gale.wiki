@@ -4,12 +4,16 @@ Gale unpacks mods the same way as r2modman/TMM (see [this page](https://github.c
 
 ## Config
 
-Gale supports all of BepInEx's config API, as long as the contents of the resulting `.cfg` file is valid UTF-8. Option names are reformatted to use `Sentence case` for consistency.
+Gale supports all of BepInEx's config API, as long as the content of the resulting `.cfg` file is valid UTF-8. Option names are reformatted to use `Sentence case` for consistency across mods.
+
+Gale's config editor works quite differently than other mod managers'. Before serving a config file to the user, it reads and parses the entire file into its own internal data format. With every change, the whole file is re-serialized and written to disk. This method lets Gale display options in a rich way, but may result in file being slightly altered, such as added newlines and changed order of options and sections. However, none of this should affect the most commonly used high-level config APIs.
 
 > [!TIP]
 > To hide a config option, set its section to `string.Empty`. This is useful for options you don't want the user to edit, for example a file version field used to migrate config files automatically.
 
-**Dropdowns** are shown when the option type is an enum, or if you provide an `AcceptableValuesList`.
+### Dropdowns
+
+Dropdowns are shown when the option type is an enum, or if you provide an `AcceptableValuesList`. If the enum type has a `[Flag]` attribute, it becomes multi-select.
 
 ```cs
 enum Difficulty {
@@ -19,14 +23,16 @@ enum Difficulty {
    Nightmare
 }
 
-file.Bind<Difficulty>("Difficulty", "...", "...", Difficulty.Medium);
+file.Bind<Difficulty>("...", "Difficulty", "...", Difficulty.Medium);
 // or
-file.Bind<string>("Difficulty", "...", "...", "Medium", new AcceptableValuesList<string>("Easy", "Medium", "Hard", "Nightmare"))
+file.Bind<string>("...", "Difficulty", "...", "Medium", new AcceptableValuesList<string>("Easy", "Medium", "Hard", "Nightmare"))
 ```
 
 ![config dropdown](https://github.com/user-attachments/assets/da431011-9455-4e1a-b3ec-35d35f75fe71)
 
-**Sliders** are shown when the option type is a number (`int`, `float`, `double`, e.t.c) and its bounded with a min and max. Step size for integer sliders is 1 and 0.1 for decimal sliders, although any value can be entered in the input field.
+### Sliders & number fields
+
+Sliders are shown when the option type is a number (`int`, `float`, `double`, e.t.c) and its bounded with a min and max. Step size for integer sliders is 1 and 0.1 for decimal sliders, although any applicable value can be entered in the input field.
 
 ```cs
 file.Bind<int>("MaxPlayers", "...", "...", 16, new AcceptableValueRange<int>(4, 32));
@@ -35,3 +41,32 @@ file.Bind<float>("DuckDamage", "...", "...", 1.5);
 ```
 
 ![config options](https://github.com/user-attachments/assets/4fe352e7-07e0-49c6-b8ff-cd13c7a8349d)
+
+### Checkboxes
+
+Checkboxes are shown for boolean options.
+
+![checkbox option](https://github.com/user-attachments/assets/8fa76d0e-8ccd-429d-a928-b9620efe31c5)
+
+### Text fields
+
+Text fields are created when option type is string, or a type not normally supported by BepInEx (using custom [TomlTypeConverters](https://github.com/BepInEx/BepInEx/blob/v5-lts/BepInEx/Configuration/TomlTypeConverter.cs)).
+
+![text fields](https://github.com/user-attachments/assets/318d0bdf-38fb-42f9-9053-ba1aa0c326db)
+
+Additionally, a button to expand the field into a dialog is shown in any of the following cases:
+
+- The description of the option contains `ListSeparator=X`, where `X` is any unicode character.
+- The option is over 100 characters long.
+- The option contains a newline (`\n`).
+- The description does not contain a `ListSeparator` specifier **and** the option contains a comma (`,`).
+
+The dialog contains a resizable multiline input as well as a list editor, where the option is split up according to the specified `ListSeparator`, or `,` by default.
+
+![option dialog 1](https://github.com/user-attachments/assets/56b932e4-8136-4e9f-9094-9f425a1476c8)
+
+![option dialog 2](https://github.com/user-attachments/assets/45e9f4df-3813-4dca-95ef-99ebc229f266)
+
+### Orphaned options
+
+Orphaned options are created when BepInEx reads an option from a config file, but no mods bind to that option. While Gale preserves them internally, orphaned entries as well as sections and files consisting only of such entries are hidden in the UI.
