@@ -57,13 +57,43 @@ file.Bind<float>("DuckDamage", "...", "...", 1.5);
 
 Checkboxes are shown for boolean options.
 
+```cs
+file.Bind<bool>("AllowFriendlyFire", "...", "...", true);
+```
+
 ![checkbox option](https://github.com/user-attachments/assets/8fa76d0e-8ccd-429d-a928-b9620efe31c5)
 
 ### Text fields
 
 Text fields are created when option type is string, or a type not normally supported by BepInEx (using custom [TomlTypeConverters](https://github.com/BepInEx/BepInEx/blob/v5-lts/BepInEx/Configuration/TomlTypeConverter.cs)).
 
-![text fields](https://github.com/user-attachments/assets/318d0bdf-38fb-42f9-9053-ba1aa0c326db)
+```cs
+file.Bind<string>("WarningMessage", "...", "...", "Alert");
+file.Bind<string>("Rarity", "...", "How often you'll see the scrap on each moon. ListSeparator=,", string.Empty);
+file.Bind<string>("Rarity2", "...", "How often you'll see the scrap on each moon, with pipes! ListSeparator=|", string.Empty);
+
+class FruitList {
+    public List<string> Items;
+}
+
+TomlTypeConverter.AddConverter(typeof(FruitList), new TypeConverter {
+    ConvertToString = (obj, type) => {
+        var list = (FruitList)obj;
+        return string.Join(", ", list.Items);
+    },
+    ConvertToObject = (str, type) => {
+        var list = new List<string>();
+        foreach (var item in str.Split(',')) {
+            list.Add(item.Trim());
+        }
+        return new FruitList { Items = list };
+    }
+});
+
+file.Bind<FruitList>("Fruits", "...", "...", new FruitList() { Items = ["Banana", "Apple", "Orange"] });
+```
+
+![text fields](https://github.com/user-attachments/assets/40d577b9-b4a5-41d0-911f-db97c7b10147)
 
 Additionally, a button to expand the field into a dialog is shown in any of the following cases:
 
