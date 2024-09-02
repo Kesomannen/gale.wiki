@@ -1,6 +1,9 @@
 ## Structure
 
-Gale unpacks mods the same way as r2modman/TMM (see [this page](https://github.com/ebkr/r2modmanPlus/wiki/Structuring-your-Thunderstore-package) on r2modman's wiki).
+Gale unpacks mods the same way as r2modman/TMM (see [this page](https://github.com/ebkr/r2modmanPlus/wiki/Structuring-your-Thunderstore-package) on r2modman's wiki). However, Gale installs mods using hard links instead of copying files. This means there will ever only be one copy of your mod on a user's machine. Files inside the `config` folder are an exception to this, and are instead copied for each profile.
+
+> [!WARNING]
+> Never put mutable files outside of the `config` folder, as they are shared across all of the user's profiles.
 
 ## Config
 
