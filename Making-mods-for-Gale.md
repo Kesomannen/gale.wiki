@@ -5,6 +5,10 @@ Gale unpacks mods the same way as r2modman/TMM (see [this page](https://github.c
 > [!WARNING]
 > Never put mutable files outside of the `config` folder, as they are shared across all of the user's profiles.
 
+## Dependencies
+
+When resolving dependencies, Gale goes layer-by-layer down the tree. If it finds multiple instances of a mod, it chooses the first version encountered. Installing a mod will not override existing files.
+
 ## Config
 
 Gale supports all of BepInEx's config API, as long as the content of the resulting file is valid UTF-8. Option names are reformatted to use `Sentence case` for consistency across mods. As well as parsing any `.cfg` files it encounters, Gale also lists files with the following extensions:
