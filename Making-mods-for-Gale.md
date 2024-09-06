@@ -8,7 +8,7 @@ Gale unpacks mods the same way as r2modman/TMM (see [this page](https://github.c
 ## Dependencies
 
 Gale follows these rules when installing mods:
-- It goes layer-by-layer down the dependency tree.
+- It goes layer-by-layer down the dependency tree, installing the mods further up first.
 - If multiple instances of a mod are found, it chooses the first version encountered.
 - Mod installation never overrides existing files.
 
