@@ -1,4 +1,4 @@
-### Windows
+# Windows
 
 Firstly, make sure you have done all of the [Tauri prerequisites](https://tauri.app/v1/guides/getting-started/prerequisites).
 
@@ -18,7 +18,7 @@ After a while, it will output both an .msi and an .exe installer in the `src-tau
 > [!NOTE]
 > If you want to modify/distribute the app, keep in mind the [license](/LICENSE).
 
-### Linux
+# Linux
 
 **Install the required tools and build chain**
 
