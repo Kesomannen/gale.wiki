@@ -26,9 +26,6 @@ Gale supports all of BepInEx's config API, as long as the content of the resulti
 > Gale's config editor works quite differently than other mod managers'. Before serving a config file to the user, it reads and parses the entire file into its own internal data format. With every change, the whole file is re-serialized and written to disk. This method lets Gale display options in a rich way, but may result in file being slightly altered, such as added newlines and changed order of options and sections. 
 However, none of this should affect the most commonly used high-level config APIs.
 
-> [!TIP]
-> To hide a config option, set its section to `string.Empty`. This is useful for options you don't want the user to edit, for example a file version field used to migrate config files automatically.
-
 ### Dropdowns
 
 Dropdowns are shown when the option type is an enum, or if you provide an `AcceptableValuesList`. If the enum type has a `[Flag]` attribute, it becomes multi-select.
