@@ -14,7 +14,9 @@ Gale follows these rules when installing mods:
 
 ## Config
 
-Gale supports all of BepInEx's config API, as long as the content of the resulting file is valid UTF-8. Option names are reformatted to use `Sentence case` for consistency across mods. As well as parsing any `.cfg` files it encounters, Gale also lists files with the following extensions:
+Gale supports all of BepInEx's config API, as long as the content of the resulting file is valid UTF-8. Option names are reformatted to use `Sentence case` for consistency across mods. 
+
+As well as parsing any `.cfg` files it encounters, Gale also lists files with the following extensions:
 
 - `.json` 
 - `.toml` 
