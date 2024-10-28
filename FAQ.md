@@ -5,3 +5,7 @@ Yes, by going to the menubar then `Export > ...profile as code`. Codes generated
 ### Do I also need Thunderstore Mod Manager installed to use Gale?
 
 No, Gale does not depend on the Thunderstore Mod Manager app. However it does still use Thunderstore's database, so you have access to all the same mods.
+
+### The app immediately closes and then runs only in the background!
+
+If you're on Windows, you might be missing Microsoft Edge WebView2 Runtime. Install it and try again.
