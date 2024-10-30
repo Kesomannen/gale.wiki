@@ -2,7 +2,7 @@ Here's a detailed rundown of Gale's features:
 
 - **Download, install and manage mods and their dependencies**
 
-  > Mods in Gale are neatly organized into profiles, without touching the base game files. You can install, update, uninstall and launch mods with just a few clicks. Gale uses Thunderstore's API, which means you have access all the same mods as other similar managers.
+  > Mods in Gale are organized into profiles, without touching the base game files. You can install, update, uninstall and launch mods with just a few clicks. Gale uses Thunderstore's API, which means you have access all the same mods as other similar managers.
 
 - **Support for most of the games on Thunderstore**
 
