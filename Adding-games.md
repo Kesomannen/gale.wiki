@@ -5,7 +5,7 @@ This article covers how to add support for games to Gale. Currently Gale only su
 2. The fields are as follows:
   - `name` - the name as displayed in the UI. _Required_
   - `modLoader`- the mod loader to use for the game. Currently the only valid value is "BepInEx". _Required_
-  - `platforms` - info about the platforms where the game is available. Currently only Steam is supported. _Required_
+  - `platforms` - info about the platforms where the game is available. _Required_
     - `steam` _Required_
       - `id` - Steam's internal ID for the game. You can find this on [SteamDB](https://steamdb.info/). _Required_
       - `dir_name` - The name of the game's directory when installed on Steam. Defaults to `name`.
