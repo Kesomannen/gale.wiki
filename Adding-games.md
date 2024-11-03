@@ -3,7 +3,7 @@ This article covers how to add support for games to Gale. Currently Gale only su
 1. In `src-tauri/games.json`, add an entry to the array.
 
 2. The fields are as follows:
-  - `name` - the name as displayed on the UI. _Required_
+  - `name` - the name as displayed in the UI. _Required_
   - `modLoader`- the mod loader to use for the game. Currently the only valid value is "BepInEx". _Required_
   - `platforms` - info about the platforms where the game is available. Currently only Steam is supported. _Required_
     - `steam` _Required_
