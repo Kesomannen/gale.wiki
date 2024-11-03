@@ -1,6 +1,6 @@
 This article covers how to add support for games to Gale. Currently Gale only supports games which use BepInEx as the mod loader and are install with Steam. The game also obviously needs to be on https://thunderstore.io/.
 
-1. In `src-tauri/games`, add an entry to the bottom of the array.
+1. In `src-tauri/games.json`, add an entry to the array.
 
 2. The fields are as follows:
   - `name` - the name as displayed on the UI. _Required_
