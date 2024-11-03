@@ -10,10 +10,12 @@ This article covers how to add support for games to Gale. Currently Gale only su
       - `id` - Steam's internal ID for the game. You can find this on [SteamDB](https://steamdb.info/). _Required_
       - `dir_name` - The name of the game's directory when installed on Steam. Defaults to `name`.
   - `popular` - whether the game is grouped under "Popular communities" on thunderstore.io. Defaults to false.
-  - `slug` - the game's URL slug on thunderstore. Defaults to the `kebab-case` version of `name` which is usually correct. However if the name contains special characters or acronyms, you have to specify this manually.
+  - `r2dirName`- r2modman's internal name for the game. This can be found by going to the path where r2modman stores profiles for the game, e.g. `r2modmanPlus/LethalCompany/profiles/Default`. Defaults to the `PascalCase` version of `slug`.
+  - `subdirs` - any extra "override folders" for the game. See [this page](https://github.com/ebkr/r2modmanPlus/wiki/Structuring-your-Thunderstore-package) on r2modman's wiki for more information.
+  - `slug` - the game's URL slug on thunderstore. Defaults to the `kebab-case` version of `name`. This is usually correct, however if the name contains acronyms or special characters, you may have to specify this manually.
 
 > [!TIP] 
-> You can find the slug by going to the game's thunderstore page and looking at the last segment of the link:
+> You can find the slug by going to the game's thunderstore page and looking at the last segment of the URL:
 > ```
 > https://thunderstore.io/c/lethal-company/
 >                           <--- SLUG --->
