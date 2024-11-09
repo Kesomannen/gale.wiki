@@ -6,7 +6,7 @@ Here's a detailed rundown of Gale's features:
 
 - **Support for most of the games on Thunderstore**
 
-  > Gale currently only supports games that use the [BepInEx]() plugin framework, which includes Lethal Company, Risk of Rain 2, Valheim and a majority of games on Thunderstore. Support for other frameworks, such as Titanfall's Northstar, may come in the future.
+  > Gale currently only supports games that use the [BepInEx]() plugin framework, which includes Lethal Company, Risk of Rain 2, Valheim and a majority of games on Thunderstore.
 
 - **Import & export profiles**
 
