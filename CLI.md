@@ -2,6 +2,8 @@ You can provide arguments to the Gale executable in order to do certain actions 
 
 | Argument | Description |
 | :--- | :--- |
-| `--game <game_id>` | Sets the active game, specified by its ID, e.g `lethal-company`. Any other arguments are "ran" after this one. If omitted, the last selected game is used. |
-| `--profile <profile_name>` | Sets the active profile for the active game. If omitted, the last selected profile is used. |
-| `--launch` | Launches the active game with the active profile. This also prevents the app from opening. |
+| `--game <slug>`<br>`-g <slug>` | Sets the active game, specified by its URL slug on thunderstore, e.g `lethal-company`. Any other arguments are "ran" after this one. If omitted, the last selected game is used. |
+| `--profile <name>`<br>`-p <name>` | Sets the active profile for the active game. If omitted, the last selected profile is used. |
+| `--install <path>`<br>`-i <path>` | Installs a local mod from a zip archive in the active profile. If a local mod with the same name is already installed, it is overriden. Any missing dependencies are installed first, which may require downloads. |
+| `--launch`<br>`-l` | Launches the active game with the active profile. |
+| `--no-gui` | Stops the app from running after all console arguments have been resolved. |
