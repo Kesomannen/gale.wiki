@@ -4,9 +4,9 @@ Here's a detailed rundown of Gale's features:
 
   > Mods in Gale are organized into profiles, without touching the base game files. You can install, update, uninstall and launch mods with just a few clicks. Gale uses Thunderstore's API, which means you have access all the same mods as other similar managers.
 
-- **Support for most of the games on Thunderstore**
+- **Support for every game on Thunderstore**
 
-  > Gale currently only supports games that use the [BepInEx]() plugin framework, which includes Lethal Company, Risk of Rain 2, Valheim and a majority of games on Thunderstore.
+  > Gale supports all the games and modding frameworks currently found on Thunderstore and in similar mod managers.
 
 - **Import & export profiles**
 
