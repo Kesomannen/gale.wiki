@@ -14,7 +14,7 @@ Here's a detailed rundown of Gale's features:
 
 - **Feature-rich config editor**
 
-  > `.cfg` files can be edited directly in the app, where options are shown as checkboxes, sliders and input fields instead of raw text.
+  > BepInEx `.cfg` and TackleBox `.json` files can be edited directly in the app, where options are shown as checkboxes, sliders and input fields instead of raw text.
 
 - **Modpack creator**
 
