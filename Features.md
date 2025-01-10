@@ -10,7 +10,7 @@ Here's a detailed rundown of Gale's features:
 
 - **Import & export profiles**
 
-  > Like with other managers, Gale allows you to export/import profiles to/from codes and files. These are fully compatible with r2modman and Thunderstore Mod Manager.
+  > Like with other thunderstore clients, Gale allows you to export/import profiles to/from codes and files. These are fully compatible with r2modman and Thunderstore Mod Manager.
 
 - **Feature-rich config editor**
 
