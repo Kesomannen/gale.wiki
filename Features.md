@@ -22,7 +22,7 @@ Here's a detailed rundown of Gale's features:
 
 - **Launch games with any number of instances**
 
-  > Gale launches games either through Steam or directly through the executable. When using the _Direct_ launch mode, you can specify how many instances of the game to launch, as well as a delay between launches.
+  > Gale launches games either via Steam or directly from the executable. When using the _Direct_ launch mode, you can specify how many instances of the game to launch, as well as a delay between launches.
 
 - **Blazingly fast**
 
