@@ -14,7 +14,7 @@ Here's a detailed rundown of Gale's features:
 
 - **Feature-rich config editor**
 
-  > BepInEx `.cfg` and TackleBox `.json` files can be edited directly in the app, where options are shown as checkboxes, sliders and input fields instead of raw text.
+  > BepInEx `.cfg` and WEBFISHING TackleBox `.json` files can be edited directly in the app, where options are shown as checkboxes, sliders and input fields instead of raw text.
 
 - **Modpack creator**
 
@@ -22,7 +22,7 @@ Here's a detailed rundown of Gale's features:
 
 - **Launch games with any number of instances**
 
-  > Gale launches games either via Steam or directly from the executable. When using the _Direct_ launch mode, you can specify how many instances of the game to launch, as well as a delay between launches.
+  > Gale launches games either via your launcher (Steam, Epic Games, e.t.c.) or directly from the executable. When using the _Direct_ launch mode, you can specify how many instances of the game to launch, as well as a delay between launches.
 
 - **Blazingly fast**
 
