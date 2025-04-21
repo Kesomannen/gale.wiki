@@ -9,3 +9,7 @@ No, Gale does not depend on the Thunderstore Mod Manager app. However it does st
 ### The app immediately closes and then runs only in the background!
 
 If you're on Windows, you might be missing Microsoft Edge WebView2 Runtime. Install it and try again.
+
+### I'm getting `The token supplied to the function is invalid (os error -2146893048).` when I try to download a mod!
+
+This an issue with MalwareBytes. Add Gale as an exception and the error should be fixed.
