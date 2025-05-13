@@ -30,6 +30,10 @@ When the owner pushes a change, click the `Pull update` button to sync your prof
 > [!NOTE]
 > If a change was pushed while you had the profile open, Gale might not register it immediately. To manually refresh the profile's state, hit the `Refresh` button.
 
+### Disconnect a profile
+
+Hit `Disconnect` to remove a profile's connection to the server. If you are the owner, this will also prompt you whether to remove the profile from the database. Removing a profile from the database disconnects all the current clients. Keeping it means you can resume pushing updates by importing the profile with the same ID at a later time.
+
 ## API
 
 The sync API is open-source and documented to allow other apps to interface with the system. See more in the [dedicated repository](https://github.com/Kesomannen/gale-sync).
