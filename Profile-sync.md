@@ -1,4 +1,4 @@
-# Profile sync
+## Overview
 
 Profile sync is a new beta feature in Gale. Similarly to Thunderstore's codes and files, it allows you to share profiles with others. However, profile sync also has automatic updates and persistent profiles.
 
