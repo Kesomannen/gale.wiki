@@ -17,7 +17,7 @@ You can access the synced profile controls from the sync button next to the prof
 
 To create a synced profile, you need to be logged in with Discord. Note that this is currently limited to select users.
 
-After logging in, hit the `Connect` in the sync dialog to upload your profile to the server and assing it a unique ID. Share this ID with friends to let them subscribe to your profile.
+After logging in, hit `Connect` to upload your profile and assign it a unique ID. Share this ID with friends to let them subscribe to your profile.
 
 After making changes to your profile, hit `Push update` in the sync dialog to upload your changes and notify subscribers. Note that this requires you to be logged in and the owner of the profile.
 
