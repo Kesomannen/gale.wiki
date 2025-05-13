@@ -29,3 +29,7 @@ When the owner pushes a change, click the `Pull update` button to sync your prof
 
 > [!NOTE]
 > If a change was pushed while you had the profile open, Gale might not register it immediately. To manually refresh the profile's state, hit the `Refresh` button.
+
+## API
+
+The sync API is open-source and documented to allow other apps to interface with the system. See more in the [dedicated repository](https://github.com/Kesomannen/gale-sync).
