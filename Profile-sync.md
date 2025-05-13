@@ -32,7 +32,7 @@ When the owner pushes a change, click the `Pull update` button to sync your prof
 
 ### Disconnect a profile
 
-Hit `Disconnect` to remove a profile's connection to the server. If you are the owner, this will also prompt you whether to remove the profile from the database. Removing a profile from the database disconnects all the current clients. Keeping it means you can resume pushing updates by importing the profile with the same ID at a later time.
+Hit `Disconnect` to remove a profile's connection to the server. If you are the owner, this will also prompt you whether to remove the profile from the database. Removing a profile from the database disconnects all the current clients, while keeping it means you can resume pushing updates (by importing the profile with the same ID later).
 
 ## API
 
