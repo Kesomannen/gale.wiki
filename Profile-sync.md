@@ -2,9 +2,6 @@
 
 Profile sync is a new beta feature in Gale. Similarly to Thunderstore's codes, it allows you to easily share profiles with others. However, Gale's profile sync also has automatic updates and persistent profiles.
 
-> [!IMPORTANT]
-> Profile sync is currently in beta. **Profile uploading and updating is only available to select test users!**
-
 ## Tutorial
 
 Each synced profile has one owner, who is allowed to push updates to other users. While the owner must log in using Discord, the subscribers don't and can remain anonymous.
@@ -15,7 +12,7 @@ You can access the synced profile controls from the sync button next to the prof
 
 ### Create a profile
 
-To create a synced profile, you need to be logged in with Discord. Note that this is currently limited to select users.
+To create a synced profile, you need to be logged in with Discord.
 
 After logging in, hit `Connect` to upload your profile and assign it a unique ID. Share this ID with friends to let them subscribe to your profile.
 
@@ -36,4 +33,4 @@ Hit `Disconnect` to remove a profile's connection to the server. If you are the 
 
 ## API
 
-The sync API is open-source and documented to allow other apps to interface with the system. See more in the [dedicated repository](https://github.com/Kesomannen/gale-sync).
+The sync API is documented and the backend open-source to allow other apps to interface with the system. See more in the [dedicated repository](https://github.com/Kesomannen/gale-sync).
