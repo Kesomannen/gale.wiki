@@ -6,7 +6,7 @@ Additionally, make sure you have git and the tauri CLI installed (or install it 
 
 After you have cloned the repository, run the following to start a dev server:
 ```sh
-npm install
+pnpm install
 cargo tauri dev
 ```
 To build Gale, run:
