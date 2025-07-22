@@ -6,15 +6,15 @@ Here's a detailed rundown of Gale's features:
 
 - **Support for every game on Thunderstore**
 
-  > Gale supports all the games and modding frameworks currently found on Thunderstore and in similar mod managers.
+  > Gale supports all the games and modding frameworks currently found on Thunderstore and in similar mod managers. See the full list [here](https://thunderstore.io/communities/).
 
 - **Import & export profiles**
 
-  > Like with other thunderstore clients, Gale allows you to export/import profiles to/from codes and files. These are fully compatible with r2modman and Thunderstore Mod Manager.
+  > Gale allows you to export/import profiles to/from codes and files. These are fully compatible with r2modman and Thunderstore Mod Manager.
 
 - **Feature-rich config editor**
 
-  > BepInEx `.cfg` and WEBFISHING TackleBox `.json` files can be edited directly in the app, where options are shown as checkboxes, sliders and input fields instead of raw text.
+  > Most mod config files can be edited directly in the app, where options are shown as checkboxes, sliders and input fields instead of raw text.
 
 - **Modpack creator**
 
@@ -26,11 +26,11 @@ Here's a detailed rundown of Gale's features:
 
 - **Blazingly fast**
 
-  > Built with speed in mind, Gale starts up and runs considerably faster than other mod managers.
+  > Built with speed in mind, Gale starts up and runs smoothly while using a tiny amount of system resources.
 
 - **Effective disk usage**
 
-  > By linking mod files instead of copying, Gale only needs to store one copy of each mod across all your profiles. This significantly reduces disk usage and install times compared to other alternatives. The app itself is also very small, only taking ~15 MB of space.
+  > By linking mod files instead of copying, Gale only needs to store one copy of each mod across all your profiles. This significantly reduces disk usage and install times. The app itself is also very small, only taking ~15 MB of space.
 
 
 - **Automatically transfer profiles from other managers**
