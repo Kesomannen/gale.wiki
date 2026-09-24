@@ -16,6 +16,9 @@ If you're on Windows, you might be missing Microsoft Edge WebView2 Runtime. Gale
 
 If it says you already have the runtime installed, something else is causing issues with Gale and you can safely close the installer. Otherwise, proceed with the installation and Gale should launch correctly the next time.
 
+> [!TIP]
+> Microsoft Edge WebView2 Runtime is **not** the same as Microsoft Edge. The two can be installed independently.
+
 ## Why am I getting `The token supplied to the function is invalid (os error -2146893048).` when I try to download a mod?
 
 This an issue with MalwareBytes. Add Gale as an exception in the MalwareBytes settings and the error should be fixed.
