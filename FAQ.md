@@ -8,7 +8,13 @@ No, Gale does not depend on the Thunderstore Mod Manager app. However it does st
 
 ## Why does the app immediately close and then runs only in the background?
 
-If you're on Windows, you might be missing Microsoft Edge WebView2 Runtime. Install it and try again.
+If you're on Windows, you might be missing Microsoft Edge WebView2 Runtime. Gale requires to runtime to run, but it is an optional component of Windows and may be uninstalled (this is sometimes done by "debloat" tools). To install it, follow the steps:
+
+1. Visit [the download page](https://developer.microsoft.com/en-us/microsoft-edge/webview2?form=MA13LH&cs=1111190307#download) on microsoft.com.
+2. Choose an installation type. If you're unsure what to pick, go with with the "Evergreen Bootstrapper".
+3. Run the downloaded installer file.
+
+If it says you already have the runtime installed, something else is causing issues with Gale and you can safely close the installer. Otherwise, proceed with the installation and Gale should launch correctly the next time.
 
 ## Why am I getting `The token supplied to the function is invalid (os error -2146893048).` when I try to download a mod?
 
