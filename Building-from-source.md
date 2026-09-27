@@ -1,6 +1,6 @@
 # Windows
 
-Firstly, make sure you have done all of the [Tauri prerequisites](https://tauri.app/v1/guides/getting-started/prerequisites).
+Firstly, make sure you have done all of the [Tauri prerequisites](https://tauri.app/start/prerequisites/).
 
 Additionally, make sure you have git and the tauri CLI installed (or install it with `cargo install tauri-cli`).
 
